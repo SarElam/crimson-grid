@@ -71,7 +71,7 @@ GLOBAL_LIST_INIT(contact_networks, alist(
 	// CRIMSON EDIT ADD - Triads / Liaison
 	TRIAD_NETWORK = GLOB.triad_network,
 	// CRIMSON EDIT END - Triads
-	HOS_NETWORK = GLOB.hos_network,	// CRIMSON EDIT ADD - Helios Overnight Services
+	HELIOS_NETWORK = GLOB.hos_network,	// CRIMSON EDIT ADD - Helios Overnight Services
 	MAIL_NETWORK = GLOB.mail_network, // CRIMSON EDIT ADD - City Services: CG Edition
 	LAW_ENFORCEMENT_LIAISON_NETWORK = GLOB.law_enforcement_liaison_network,
 	// CRIMSON EDIT END - Triads / Liaison
