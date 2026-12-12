@@ -7402,6 +7402,7 @@
 #include "modular_corvax\modules\phones\code\endpost_feed.dm"
 #include "modular_corvax\modules\phones\code\endpost_notifications.dm"
 #include "modular_corvax\modules\phones\code\group_chats.dm"
+#include "modular_corvax\modules\phones\code\message_delete.dm"
 #include "modular_corvax\modules\phones\code\message_limits.dm"
 #include "modular_corvax\modules\phones\code\phone_book.dm"
 #include "modular_corvax\modules\phones\code\phone_photos.dm"

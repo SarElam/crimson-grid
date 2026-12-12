@@ -434,6 +434,10 @@ export const ScreenMessages = (props: {
 
   const [selectedContact, setSelectedContact] = useState<string | null>(null);
   const [messageText, setMessageText] = useState('');
+  // CORVAX EDIT ADD START - deleting messages
+  const [confirmDelete, setConfirmDelete] = useState(false);
+  useEffect(() => setConfirmDelete(false), [selectedContact]);
+  // CORVAX EDIT ADD END
   // CRIMSON EDIT ADDITION START - phone media
   const [pickingPhoto, setPickingPhoto] = useState(false);
   const [creatingGroup, setCreatingGroup] = useState(false);
@@ -565,6 +569,27 @@ export const ScreenMessages = (props: {
               style={{ cursor: 'pointer' }}
             />
             <Stack.Item grow>{getContactName(selectedContact)}</Stack.Item>
+            {/* CORVAX EDIT ADD START - deleting messages */}
+            <Button
+              icon="trash"
+              color={confirmDelete ? 'red' : 'transparent'}
+              tooltip={
+                confirmDelete
+                  ? 'Нажмите ещё раз, чтобы удалить переписку'
+                  : 'Удалить переписку'
+              }
+              onClick={() => {
+                if (!confirmDelete) {
+                  setConfirmDelete(true);
+                  return;
+                }
+                act('delete_conversation', {
+                  contact_number: selectedContact,
+                });
+                setSelectedContact(null);
+              }}
+            />
+            {/* CORVAX EDIT ADD END */}
           </Stack>
         </Stack.Item>
 
@@ -627,6 +652,20 @@ export const ScreenMessages = (props: {
                     textColor={msg.is_outgoing ? '#ffffff' : '#303030'}
                   >
                     {msg.time}
+                    {/* CORVAX EDIT ADD START - deleting messages */}
+                    <Icon
+                      name="trash"
+                      ml={1}
+                      style={{ cursor: 'pointer', opacity: 0.6 }}
+                      onClick={() =>
+                        act('delete_message', {
+                          contact_number: selectedContact,
+                          index: idx + 1,
+                          text: msg.message_text,
+                        })
+                      }
+                    />
+                    {/* CORVAX EDIT ADD END */}
                   </Box>
                 </Box>
               </Stack>
