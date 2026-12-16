@@ -1,0 +1,113 @@
+// THIS IS AN CRIMSON UI FILE
+// Helios dossier board: black and silver, like the Helios site
+
+$helios-black: #000;
+$helios-panel: #070707;
+$helios-line: #2e2e2e;
+$helios-line-strong: #4a4a4a;
+$helios-silver: #c0c0c0;
+$helios-silver-light: #e6e6e6;
+$helios-silver-dim: #7d7d7d;
+
+.Layout__content.HeliosDossierBoard {
+  background-color: $helios-black;
+  background-image: radial-gradient(
+    ellipse at 50% 0%,
+    #1c1c1f 0%,
+    #060607 45%,
+    #000 75%
+  );
+  color: $helios-silver;
+  font-family: Georgia, 'Times New Roman', serif;
+
+  .HeliosDossierBoard__header {
+    text-align: center;
+    padding: 4px 0 10px;
+    margin-bottom: 8px;
+    border-bottom: 1px solid $helios-line;
+  }
+
+  .HeliosDossierBoard__sun {
+    font-size: 26px;
+    line-height: 1;
+    color: #e8e8e8;
+    text-shadow:
+      0 0 10px #fff,
+      0 0 24px #7a7a7a;
+  }
+
+  .HeliosDossierBoard__overline {
+    font-size: 10px;
+    letter-spacing: 5px;
+    color: $helios-silver-dim;
+  }
+
+  .HeliosDossierBoard__title {
+    font-size: 22px;
+    letter-spacing: 10px;
+    color: $helios-silver-light;
+  }
+
+  .Section {
+    background-color: $helios-panel;
+    border: 1px solid $helios-line;
+  }
+
+  .Section__title {
+    border-bottom: 1px solid $helios-line-strong;
+  }
+
+  .Section__titleText {
+    color: $helios-silver-light;
+    font-weight: normal;
+    letter-spacing: 3px;
+  }
+
+  .Tab {
+    color: #9a9a9a;
+    font-family: Georgia, 'Times New Roman', serif;
+  }
+
+  .Tab--selected {
+    color: $helios-silver-light;
+    background-color: rgba(192, 192, 192, 0.12);
+  }
+
+  .LabeledList__label {
+    color: $helios-silver-dim;
+    letter-spacing: 1px;
+  }
+
+  .LabeledList__content {
+    color: $helios-silver-light;
+  }
+
+  .HeliosDossierBoard__value {
+    color: $helios-silver-light;
+  }
+
+  .Input,
+  .Dropdown__control {
+    background-color: #0a0a0a;
+    border-color: #3a3a3a;
+    color: $helios-silver-light;
+  }
+
+  .Button {
+    background-color: #151515;
+    color: $helios-silver-light;
+    border: 1px solid #5a5a5a;
+    font-family: Georgia, 'Times New Roman', serif;
+    letter-spacing: 1px;
+
+    &:hover {
+      background-color: #262626;
+    }
+  }
+
+  .NoticeBox {
+    background-color: #111;
+    color: $helios-silver;
+    border-left: 3px solid $helios-line-strong;
+  }
+}

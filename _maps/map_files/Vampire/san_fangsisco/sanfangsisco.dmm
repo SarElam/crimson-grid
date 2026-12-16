@@ -91266,6 +91266,13 @@
 /obj/machinery/radio_tranceiver/camarilla,
 /turf/open/floor/carpet/green,
 /area/vtm/interior/millennium_tower/f4)
+"rEG" = (
+/obj/structure/chair/wood/darkpack/red{
+	dir = 8
+	},
+/obj/structure/helios_dossier_board/directional/north,
+/turf/open/floor/wood/smooth/old,
+/area/vtm/interior/hos)
 "rEI" = (
 /obj/effect/turf_decal/bordur,
 /obj/effect/decal/pallet,
@@ -113184,6 +113191,15 @@
 /obj/effect/landmark/npcwall,
 /turf/open/floor/city/plating_stone,
 /area/vtm/outside/park)
+"vSM" = (
+/obj/structure/filingcabinet{
+	pixel_x = -6
+	},
+/obj/structure/filingcabinet/helios{
+	pixel_x = 7
+	},
+/turf/open/floor/carpet/darkpack/old,
+/area/vtm/interior/hos)
 "vSN" = (
 /turf/open/floor/wood/smooth/old,
 /area/vtm/interior/house/sanfran/gh_5)
@@ -298066,7 +298082,7 @@ hDE
 hDE
 hDE
 vFp
-pLu
+rEG
 pLu
 kqc
 pLu
@@ -366178,7 +366194,7 @@ tkO
 vxD
 vxD
 vFp
-kOT
+vSM
 ybk
 ybk
 ybk
